@@ -8,7 +8,7 @@ My area of interest is embedded systems. If I can choose any language to program
 
 I began my career at Aruba Networks working as an embedded software engineer on software of enterprise-grade network switches.
 
-I then did full-stack software development at Amazon working on and improving internal tooling that enables A/B testing company-wide. I have since pivoted back into embedded software.
+I then did full-stack software development at Amazon working on and improving internal tooling that enables A/B testing company-wide. I have since pivoted back into embedded software and I currently work on hardware debugging tools at Apple.
 
 Though I am currently employed, if you know of any career opportunities in embedded systems, please email me!
 
